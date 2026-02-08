@@ -1,6 +1,6 @@
 # Codex CLI Guide
 
-Practical guide and reference for **Codex CLI general tools** with command-by-command usage, safety notes, and real examples.
+Practical step-by-step guide in setting up and reference for **Codex CLI general tools** with command-by-command usage, safety notes, and real examples.
 
 ## What this includes
 
